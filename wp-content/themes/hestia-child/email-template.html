@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: Arial, sans-serif; color: #333; background: #f5f5f5; padding: 20px; margin: 0; }
+        .container { max-width: 600px; margin: 0 auto; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+        .header { background: #cc0010; padding: 20px; text-align: center; }
+        .header h1 { color: #fff; margin: 0; font-size: 24px; }
+        .info { padding: 20px; background: #fafafa; }
+        .info p { margin: 8px 0; font-size: 14px; }
+        .info strong { color: #cc0010; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #f5f5f5; }
+        thead th { background: #cc0010; color: #fff; font-weight: 600; text-transform: uppercase; font-size: 12px; }
+        tbody tr:hover { background: #fafafa; }
+        .main-product td { font-weight: 600; }
+        tfoot td { background: #fafafa; font-weight: bold; }
+        th:nth-child(2), td:nth-child(2) { text-align: center; }
+        th:nth-child(3), td:nth-child(3) { text-align: right; }
+        .footer { padding: 15px; text-align: center; background: #fafafa; color: #666; font-size: 12px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Новый заказ</h1>
+        </div>
+        <div class="info">
+            <p><strong>Имя:</strong> {{customer_name}}</p>
+            <p><strong>Телефон:</strong> {{customer_phone}}</p>
+            <p><strong>Email:</strong> {{customer_email}}</p>
+        </div>
+        <div style="padding: 20px;">
+            {{order_html}}
+        </div>
+        <div class="footer">
+            <p>Huawei Dorado &copy; {{year}}</p>
+        </div>
+    </div>
+</body>
+</html>
